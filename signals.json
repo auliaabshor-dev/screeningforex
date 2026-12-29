@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:35:07.872806+00:00",
+  "generated_at": "2026-12-29T20:46:15.401177+00:00",
   "mode": "ny",
   "disclaimer": "Alat bantu screening pribadi, bukan saran finansial.",
   "signals": [
@@ -11,13 +11,13 @@
       "session": "London range \u2192 NY breakout",
       "range_high": 1.06929,
       "range_low": 1.06644,
-      "price": 1.0644,
-      "entry": 1.0644,
-      "sl": 1.06621,
-      "tp1": 1.06197,
-      "tp2": 1.06076,
-      "atr_h1": 0.00121,
-      "sl_pips": 18.2
+      "price": 1.06293,
+      "entry": 1.06293,
+      "sl": 1.0649,
+      "tp1": 1.06029,
+      "tp2": 1.05898,
+      "atr_h1": 0.00132,
+      "sl_pips": 19.7
     },
     {
       "pair": "GBPUSD",
@@ -27,13 +27,13 @@
       "session": "London range \u2192 NY breakout",
       "range_high": 1.28059,
       "range_low": 1.27707,
-      "price": 1.27416,
-      "entry": 1.27416,
-      "sl": 1.2767,
-      "tp1": 1.27078,
-      "tp2": 1.26909,
-      "atr_h1": 0.00169,
-      "sl_pips": 25.4
+      "price": 1.27314,
+      "entry": 1.27314,
+      "sl": 1.27557,
+      "tp1": 1.26989,
+      "tp2": 1.26827,
+      "atr_h1": 0.00162,
+      "sl_pips": 24.3
     },
     {
       "pair": "USDJPY",
@@ -43,29 +43,29 @@
       "session": "London range \u2192 NY breakout",
       "range_high": 162.784,
       "range_low": 162.546,
-      "price": 162.653,
-      "entry": 162.795,
-      "sl": 162.625,
-      "tp1": 163.023,
-      "tp2": 163.137,
-      "atr_h1": 0.114,
-      "sl_pips": 17.1
+      "price": 162.74,
+      "entry": 162.793,
+      "sl": 162.652,
+      "tp1": 162.982,
+      "tp2": 163.076,
+      "atr_h1": 0.094,
+      "sl_pips": 14.1
     },
     {
       "pair": "AUDUSD",
-      "status": "WATCH",
-      "direction": "BUY",
-      "trend_h4": "up",
+      "status": "SIGNAL",
+      "direction": "SELL",
+      "trend_h4": "down",
       "session": "London range \u2192 NY breakout",
       "range_high": 0.65317,
       "range_low": 0.65134,
-      "price": 0.65053,
-      "entry": 0.65324,
-      "sl": 0.65212,
-      "tp1": 0.65473,
-      "tp2": 0.65548,
-      "atr_h1": 0.00075,
-      "sl_pips": 11.2
+      "price": 0.64981,
+      "entry": 0.64981,
+      "sl": 0.65091,
+      "tp1": 0.64835,
+      "tp2": 0.64762,
+      "atr_h1": 0.00073,
+      "sl_pips": 11.0
     },
     {
       "pair": "USDCAD",
@@ -75,13 +75,13 @@
       "session": "London range \u2192 NY breakout",
       "range_high": 1.43784,
       "range_low": 1.4341,
-      "price": 1.43956,
-      "entry": 1.43956,
-      "sl": 1.43658,
-      "tp1": 1.44353,
-      "tp2": 1.44552,
-      "atr_h1": 0.00198,
-      "sl_pips": 29.8
+      "price": 1.441,
+      "entry": 1.441,
+      "sl": 1.43801,
+      "tp1": 1.44499,
+      "tp2": 1.44698,
+      "atr_h1": 0.002,
+      "sl_pips": 29.9
     },
     {
       "pair": "NZDUSD",
@@ -91,13 +91,13 @@
       "session": "London range \u2192 NY breakout",
       "range_high": 0.5394,
       "range_low": 0.53723,
-      "price": 0.53657,
-      "entry": 0.53657,
-      "sl": 0.53786,
-      "tp1": 0.53484,
-      "tp2": 0.53398,
-      "atr_h1": 0.00086,
-      "sl_pips": 12.9
+      "price": 0.53625,
+      "entry": 0.53625,
+      "sl": 0.53742,
+      "tp1": 0.53469,
+      "tp2": 0.5339,
+      "atr_h1": 0.00078,
+      "sl_pips": 11.7
     },
     {
       "pair": "USDCHF",
@@ -107,13 +107,13 @@
       "session": "London range \u2192 NY breakout",
       "range_high": 0.86648,
       "range_low": 0.86358,
-      "price": 0.86718,
-      "entry": 0.86718,
-      "sl": 0.86526,
-      "tp1": 0.86974,
-      "tp2": 0.87102,
-      "atr_h1": 0.00128,
-      "sl_pips": 19.2
+      "price": 0.86859,
+      "entry": 0.86859,
+      "sl": 0.86664,
+      "tp1": 0.87119,
+      "tp2": 0.87249,
+      "atr_h1": 0.0013,
+      "sl_pips": 19.5
     },
     {
       "pair": "XAUUSD",
@@ -123,13 +123,13 @@
       "session": "London range \u2192 NY breakout",
       "range_high": 3637.7,
       "range_low": 3597.6,
-      "price": 3575.4,
-      "entry": 3575.4,
-      "sl": 3596.21,
-      "tp1": 3547.66,
-      "tp2": 3533.79,
-      "atr_h1": 13.87,
-      "sl_pips": 208.1
+      "price": 3554.5,
+      "entry": 3554.5,
+      "sl": 3574.34,
+      "tp1": 3528.04,
+      "tp2": 3514.81,
+      "atr_h1": 13.23,
+      "sl_pips": 198.4
     }
   ]
 }
